@@ -24,7 +24,7 @@ A aplicação gera dinamicamente códigos QR para pagamento, gerencia o status n
 
 ### 1. Clone o repositório
 ```bash
-git clone <url-do-seu-repositorio>
+git clone <https://github.com/LeCo851/WebSocket-payment-API>
 cd <pasta-do-projeto>
 ```
 
